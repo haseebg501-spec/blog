@@ -63,7 +63,12 @@ author: Hafiz Haseeb
 1. Confirm the file exists in `_posts/`, has valid YAML front matter, and uses
    no broken relative links.
 2. **Do not commit or push automatically.**
-3. Send the user a concise summary containing:
+3. Send the user a concise summary in the conversation AND send a Telegram
+   notification (if `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` are set) using:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .agents/skills/ai-newsroom-publisher/scripts/send_telegram.ps1 -Message "<short summary>"
+   ```
+   Include in the summary:
    - The draft file path (`_posts/YYYY-MM-DD-<slug>.md`)
    - Headline and target topic (Agentic AI / Tool / Offer)
    - 3-4 bullet summary of the key facts and verified sources
