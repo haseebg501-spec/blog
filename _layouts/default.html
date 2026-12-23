@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% seo %}
+  <!-- Paste your Google AdSense script tag here once approved -->
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar">
+      <a class="site-brand" href="{{ '/' | relative_url }}">Hafiz Haseeb · AI News</a>
+      <div class="nav-links">
+        <a href="{{ '/' | relative_url }}">Articles</a>
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/contact/' | relative_url }}">Contact</a>
+        <a href="https://hafizhaseeb.me">Portfolio ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    {{ content }}
+
+    <footer class="site-footer">
+      <span>© {{ site.time | date: "%Y" }} Hafiz Haseeb. All rights reserved.</span>
+      <div class="nav-links">
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a>
+        <a href="{{ '/contact/' | relative_url }}">Contact</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
