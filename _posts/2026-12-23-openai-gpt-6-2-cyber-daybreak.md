@@ -6,7 +6,6 @@ date: 2026-12-23
 categories: [OpenAI News and Updates, AI Ethics Security and Regulations]
 tags: [OpenAI, GPT-6.2 Cyber, Cybersecurity, Daybreak, Vulnerability Research]
 author: Hafiz Haseeb
-canonical_url: "https://hafizhaseeb.me/blog/2026/12/23/openai-gpt-6-2-cyber-daybreak/"
 ---
 
 OpenAI has introduced **GPT-6.2 Cyber**, a specialized cybersecurity variant of GPT-6.2 Astra engineered to uncover software vulnerabilities, generate binary patches, and red-team its own fixes. Available exclusively to vetted defenders through OpenAI's **Daybreak Red** program, the model operates directly on compiled software and firmware even when original source code is unavailable.

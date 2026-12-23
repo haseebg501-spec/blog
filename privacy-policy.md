@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Privacy Policy — Hafiz Haseeb AI & Tech News
-description: Privacy policy, cookie disclosures, and third-party advertising details for hafizhaseeb.me/blog.
+description: Privacy policy, cookie disclosures, and third-party advertising details for blogs.hafizhaseeb.me.
 permalink: /privacy-policy/
 ---
 
@@ -9,7 +9,7 @@ permalink: /privacy-policy/
 
 **Last Updated:** December 23, 2026
 
-This Privacy Policy describes how **Hafiz Haseeb — AI & Tech News** (`https://hafizhaseeb.me/blog`) handles visitor information when you browse our website.
+This Privacy Policy describes how **Hafiz Haseeb — AI & Tech News** (`https://blogs.hafizhaseeb.me`) handles visitor information when you browse our website.
 
 ## 1. Hosting & Server Logs
 This website is hosted statically on **GitHub Pages**. When you visit pages on this site, GitHub may collect standard technical log data (such as your IP address, browser type, referring page, and timestamp) to maintain security and service reliability under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
@@ -27,4 +27,4 @@ Articles on this website contain links to external research papers, official com
 This website is intended for a general technology and professional audience and does not knowingly collect personal identifiable information from children under the age of 13.
 
 ## 5. Contact
-If you have questions about this Privacy Policy, please contact us via our [Contact page](/blog/contact/).
+If you have questions about this Privacy Policy, please contact us via our [Contact page]({{ '/contact/' | relative_url }}).

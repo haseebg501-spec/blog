@@ -6,7 +6,6 @@ date: 2026-12-23
 categories: [OpenAI News and Updates, AI Business and Industry]
 tags: [OpenAI, GPT-Ada, OpenAI Voyager, Chip Design, Enterprise AI]
 author: Hafiz Haseeb
-canonical_url: "https://hafizhaseeb.me/blog/2026/12/23/openai-voyager-gpt-ada-enterprise/"
 ---
 
 OpenAI has launched **OpenAI Voyager**, an invite-only program that gives select enterprise and research partners early access to pre-release frontier capabilities—starting with a new model named **GPT-Ada**. Rather than debuting on a public API, GPT-Ada is deployed through private partner agreements across Codex, Microsoft Foundry, and GitHub Copilot to tackle complex engineering problems in silicon design, systems optimization, and 3D game development.

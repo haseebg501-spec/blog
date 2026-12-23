@@ -1,16 +1,57 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  {% seo %}
-</head>
-<body>
-  <nav><a href="{{ '/' | relative_url }}">← All AI Articles</a> | <a href="https://hafizhaseeb.me">Portfolio</a></nav>
-  <article>
-    <h1>{{ page.title }}</h1>
-    <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+---
+layout: default
+---
+
+<article class="post">
+  <p class="back-link"><a href="{{ '/' | relative_url }}">← All AI Articles</a></p>
+
+  {% if page.categories.size > 0 %}
+    <div class="post-badges">
+      {% for category in page.categories %}
+        <span class="badge">{{ category }}</span>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <h1>{{ page.title }}</h1>
+
+  {% assign words = content | number_of_words %}
+  {% assign minutes = words | divided_by: 200 %}
+  {% if minutes < 1 %}{% assign minutes = 1 %}{% endif %}
+
+  <p class="post-meta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+    · By {{ page.author | default: site.author }}
+    · {{ minutes }} min read
+  </p>
+
+  <div class="post-content">
     {{ content }}
-  </article>
-</body>
-</html>
+  </div>
+
+  {% if page.tags.size > 0 %}
+    <div class="post-tags">
+      <span class="tags-label">Topics:</span>
+      {% for tag in page.tags %}
+        <span class="tag">#{{ tag }}</span>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  {% if page.previous or page.next %}
+    <nav class="post-nav" aria-label="Article navigation">
+      <div class="post-nav-prev">
+        {% if page.previous %}
+          <span class="post-nav-label">Previous Article</span>
+          <a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>
+        {% endif %}
+      </div>
+      <div class="post-nav-next">
+        {% if page.next %}
+          <span class="post-nav-label">Next Article</span>
+          <a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>
+        {% endif %}
+      </div>
+    </nav>
+  {% endif %}
+</article>

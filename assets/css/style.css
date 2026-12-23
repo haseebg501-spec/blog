@@ -106,6 +106,36 @@ h3 {
   margin-bottom: 1.75rem;
 }
 
+.newsroom-intro {
+  color: var(--muted);
+  margin-top: 0;
+  margin-bottom: 1.75rem;
+}
+
+.back-link {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.post-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--accent);
+}
+
 .post-list {
   list-style: none;
   padding: 0;
@@ -116,11 +146,70 @@ h3 {
   border-bottom: 1px solid var(--border);
 }
 
+.post-list .post-meta {
+  margin-bottom: 0.25rem;
+}
+
 .post-list h2 {
   margin: 0.25rem 0 0.4rem;
   font-size: 1.3rem;
   border: none;
   padding: 0;
+}
+
+.post-excerpt {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.88rem;
+}
+
+.tags-label {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.tag {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.15rem 0.5rem;
+  color: var(--muted);
+}
+
+.post-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.post-nav-label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0.25rem;
+}
+
+.post-nav-next {
+  text-align: right;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
 
 table {

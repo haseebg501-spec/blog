@@ -7,7 +7,7 @@ permalink: /about/
 
 # About This Publication
 
-**Hafiz Haseeb — AI & Tech News** (`hafizhaseeb.me/blog`) is an independent technology publication covering Artificial Intelligence breakthroughs, developer tools, frontier language models, cybersecurity research, and the real-world impact of emerging software.
+**Hafiz Haseeb — AI & Tech News** (`blogs.hafizhaseeb.me`) is an independent technology publication covering Artificial Intelligence breakthroughs, developer tools, frontier language models, cybersecurity research, and the real-world impact of emerging software.
 
 ## Editorial Standards
 Every article published on this site is built around three core principles:
@@ -19,4 +19,4 @@ Every article published on this site is built around three core principles:
 This publication is edited and maintained by **Hafiz Haseeb**, a computer science student and accounts/systems administrator based in Lahore, Pakistan, with hands-on experience in web automation, database systems, and static web engineering.
 
 * **Main Portfolio:** [hafizhaseeb.me](https://hafizhaseeb.me)
-* **Editorial Inquiries & Corrections:** Visit our [Contact page](/blog/contact/).
+* **Editorial Inquiries & Corrections:** Visit our [Contact page]({{ '/contact/' | relative_url }}).

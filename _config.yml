@@ -1,8 +1,23 @@
 title: "Hafiz Haseeb — AI & Tech News"
 description: "Daily AI news, developer tools, and emerging technology analysis."
-url: "https://hafizhaseeb.me"
-baseurl: "/blog"
+author: "Hafiz Haseeb"
+lang: en
+url: "https://blogs.hafizhaseeb.me"
+baseurl: ""
 permalink: /:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Hafiz Haseeb"

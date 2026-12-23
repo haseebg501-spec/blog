@@ -6,7 +6,6 @@ date: 2026-12-23
 categories: [Anthropic and Claude, AI Models and LLM Developments]
 tags: [Anthropic, Claude Opus 5.6, Claude Sonnet 5.6, AI Safety, LLM Benchmarks]
 author: Hafiz Haseeb
-canonical_url: "https://hafizhaseeb.me/blog/2026/12/23/anthropic-claude-opus-5-6-sonnet-5-6-release/"
 ---
 
 Anthropic has officially released **Claude Opus 5.6** and **Claude Sonnet 5.6**, upgrading both its flagship reasoning model and its everyday workhorse without raising API prices. Alongside major leaps in software engineering, 3D spatial generation, and long-document accuracy, the release introduces strict automated classifiers that reroute biology, cryptography, and large language model (LLM) pretraining queries to older 5.5 models.
