@@ -1,0 +1,8 @@
+title: "Hafiz Haseeb — AI & Tech News"
+description: "Daily AI news, developer tools, and emerging technology analysis."
+url: "https://hafizhaseeb.me"
+baseurl: "/blog"
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
