@@ -11,6 +11,8 @@ if ([string]::IsNullOrWhiteSpace($token) -or [string]::IsNullOrWhiteSpace($chatI
     exit 1
 }
 
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
 $uri = "https://api.telegram.org/bot$token/sendMessage"
 $body = @{
     chat_id = $chatId
